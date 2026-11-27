@@ -1,8 +1,8 @@
-# Hei, jeg er Oskar
+# Velkommen til min profil!
 
 Jeg studerer **IT og informasjonssystemer** ved Universitetet i Agder (3. år) og søker stillinger som **juniorutvikler**. Jeg er også åpen for andre IT-roller.
 
-Jeg liker å bygge brukervennlige systemer fra database til grensesnitt, og har særlig jobbet med webutvikling i .NET, kartløsninger (GIS) og Python.
+Jeg liker å bygge brukervennlige systemer fra database til grensesnitt. Gjennom forskjellige semesterprosjekt har jeg bl.a jobbet med webutvikling i .NET, kartløsninger (GIS) og RAG løsninger for ulike organisasjoner. Av fritidsprosjekter har jeg utforsket IOS utvikling i xcode (Swift) og databaseløsninger som firebase og supabase.
 
 - **Nå:** Praksis hos **Kartverket** (høsten 2026), der vi utvikler en AI-drevet økonomiveileder
 - **Lærer:** RAG-løsninger, språkmodeller og vektordatabaser
@@ -18,7 +18,7 @@ Jeg liker å bygge brukervennlige systemer fra database til grensesnitt, og har 
 | **Språk** | C#, Python, JavaScript, SQL, HTML/CSS |
 | **Backend** | ASP.NET Core MVC, Entity Framework Core, ASP.NET Core Identity |
 | **Frontend** | Razor, Tailwind CSS, React |
-| **Database** | MariaDB/MySQL, PostgreSQL/PostGIS, Supabase |
+| **Database** | MariaDB/MySQL, PostgreSQL/PostGIS, Supabase, Firebase |
 | **GIS** | Leaflet, MapLibre GL JS, GeoJSON, WMS |
 | **Verktøy** | Git/GitHub, Docker og Docker Compose, xUnit, Jupyter |
 
