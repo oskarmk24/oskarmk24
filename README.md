@@ -35,12 +35,6 @@ Systemet har rollebasert tilgang med fire roller, organisasjoner, varsler, utkas
 
 *Min rolle:* Hovedbidragsyter i en gruppe på seks. Jeg skrev omtrent halvparten av commitene, blant annet varslingssystemet, utkastfunksjonen, dashbord for piloter og registerførere, testdata og enhetstester.
 
-### [Skoleberedskap i Norge](https://github.com/Karostudent/IS-218-Webutvikling-GIS-Kartografi-Semesterprosjekt)
-**JavaScript · PostGIS · Supabase · Python/Jupyter**
-
-GIS-analyse av hvor langt norske skoler ligger fra nærmeste tilfluktsrom, og hvor stor kapasiteten er i hvert sivilforsvarsdistrikt.
-
-Prosjektet består av et interaktivt webkart med romlige spørringer og en notebook med en grundigere analyse.
 
 ### [Smart Library System](https://github.com/oskarmk24/Mandatory-Assignment)
 **Python · Algoritmer og datastrukturer**
