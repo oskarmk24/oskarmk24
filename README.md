@@ -33,7 +33,7 @@ Fullstack-system laget i samarbeid med Kartverket, der piloter rapporterer luftf
 
 Systemet har rollebasert tilgang med fire roller, organisasjoner, varsler, utkast og sikkerhetstesting (CSRF, XSS, SQL-injeksjon og CSP).
 
-*Min rolle:* Hovedbidragsyter i en gruppe på seks. Jeg skrev omtrent halvparten av commitene, blant annet varslingssystemet, utkastfunksjonen, dashbord for piloter og registerførere, testdata og enhetstester.
+*Min rolle:* Fullstack-utvikler og tech-lead i en gruppe på seks der jeg utviklet blant annet varslingssystemet, utkastfunksjonen, dashbord for piloter og registerførere, testdata og enhetstester.
 
 
 
