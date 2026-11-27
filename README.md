@@ -36,10 +36,6 @@ Systemet har rollebasert tilgang med fire roller, organisasjoner, varsler, utkas
 *Min rolle:* Hovedbidragsyter i en gruppe på seks. Jeg skrev omtrent halvparten av commitene, blant annet varslingssystemet, utkastfunksjonen, dashbord for piloter og registerførere, testdata og enhetstester.
 
 
-### [Smart Library System](https://github.com/oskarmk24/Mandatory-Assignment)
-**Python · Algoritmer og datastrukturer**
-
-Kommandolinjebasert biblioteksystem for søk, utlån og ventelister. Prosjektet viser bevisste valg av datastrukturer: hashtabeller for oppslag i O(1) og køer for ventelister.
 
 ### [Kartverket Praksis 2026](https://github.com/snbhansen/KartverketPraksis26)
 **HTML · CSS · JavaScript**
