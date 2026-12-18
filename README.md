@@ -4,7 +4,7 @@ Jeg studerer **IT og informasjonssystemer** ved Universitetet i Agder (3. år) o
 
 Jeg liker å bygge brukervennlige systemer fra database til grensesnitt. Gjennom forskjellige semesterprosjekt har jeg bl.a jobbet med webutvikling i .NET, kartløsninger (GIS) og RAG løsninger for ulike organisasjoner. Av fritidsprosjekter har jeg utforsket IOS utvikling i xcode (Swift) og databaseløsninger som firebase og supabase.
 
-- **Nå:** Praksis hos **Kartverket** (høsten 2026), der vi utvikler en AI-drevet økonomiveileder
+- **Nå:** Bachelorprosjekt hos **Kartverket** (Våren 2027), der vi utvikler en AI-drevet økonomiveileder
 - **Lærer:** RAG-løsninger, språkmodeller og vektordatabaser
 - **Sted:** Agder
 - **Kontakt:** [LinkedIn](https://www.linkedin.com/in/oskar-kirkbride)
